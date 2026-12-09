@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html 表单</title>
+</head>
+<body>
+    
+    <form action="#">
+        <!--label 中的 for 对于 id 来说是唯一的，也就是说不能重复
+        所以密码和用户名中可以用 label 的 for 。但是爱好和性别就不
+        能用了，因为可以重复-->
+        <label for="username">用户名：</label>
+        <input type="text" placeholder="请输入用户名">
+        <br><br>
+        <label for="pwd">密码： </label>
+        <!--password 是个密码专用，输入时可以变成星号-->
+        <input type="password" id="pwd" ="请输入密码">
+    
+        <br><br>
+        <label >性别</label>
+        <!--单选的type对应的属性值为radio-->
+        <input type="radio" name="gender">男
+        <input type="radio" name="gender">女
+
+        <hr>
+        <label >爱好</label>
+        <!--多选的type对应的属性值为checkbox-->>
+        <input type="checkbox" name="hobby">唱歌
+        <input type="checkbox" name="hobby">跳舞
+        <input type="checkbox" name="hobby">足球
+        <input type="checkbox" name="hobby">画画
+
+        <input type="submit">提交
+        <!--这个submit是提交到某个服务器上-->
+    </form>
+    <form action=""></form>
+</body>
+</html>

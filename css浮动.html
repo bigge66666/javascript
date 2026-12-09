@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css浮 动</title>
+    <style>
+        .father{
+            background-color: red;
+            border: 3px;
+            /*这个方法清除坍塌*/
+            overflow: hidden;
+        }
+        
+        .left-son{
+            background-color: aqua;
+            height: 200px;
+            width: 100px;
+            float: left;
+        }
+        .right-son{
+            background-color: aqua;
+            height: 200px;
+            width: 100px;
+            float: right;
+        }
+    </style>
+
+</head>
+<body>
+<!--浮动让块内元素更灵活自由地排列
+也就是文本在盒子内自由浮动 -->>    
+    <div class="father">
+        <div class="left-son">左浮动</div>
+        <div class="right-son">右浮动</div>
+    </div>
+    <p>这是一段文本这是一段文本这是一段文本这是一段文本这是一段文本这是一段文本这是一段文本
+        这是一段文本这是一段文本这是一段文本这是一段文本这是一段文本</p>
+
+
+</body>
+</html>

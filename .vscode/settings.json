@@ -1,0 +1,7 @@
+{
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 150,
+    "liveServer.settings.port": 5500,
+    "liveServer.settings.wait": 100,
+    "liveServer.settings.fullReload": true
+}
