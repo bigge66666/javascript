@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>正式上线</title>
+</head>
+<style>
+    h1.jinggao{
+        background-color: red;
+        color: brown;            
+    }
+    h1{
+        text-align: center;
+        color:red;
+
+    }
+    h2{
+        background-color: blue;
+        text-align: center;
+
+    }
+    h3{
+        background-color: aqua;
+        text-align: center;
+    }
+    .laofei_image{
+        display: block;
+         width: 500px;
+        height: 300px;
+        margin: 20px auto
+    }
+    .button1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+</style>
+<body>
+    <form action="">
+    <h1 class="jinggao">⚠------------注意！注意！-----------⚠</h1>
+    <h1>我是老肥，现在正式接管前端</>
+        <h2>我已掌握html和css</h2>
+        <h3>甚至JavaScript也不在话下</h3>
+        <h3>javascript的dom结构有点 复杂，但是也是被我学会了</h3>
+    <img class="laofei_image" 
+        src="微信图片_20261208213309_47_4.jpg" 
+        alt="laofei">
+    <p style="text-align: center; ">是否收到？</p>
+    <div class="button1">
+    <button type="button" onclick="button_event1()">是</button>
+    <button type="button" onclick="button_evnet2()">否</button>
+    </div>
+    <script>
+
+        function button_event1(){
+            alert('恭喜你回答正确,即将呈现学习痕迹');
+            window.location.href = "https://github.com/bigge66666/javascript"
+        }
+        function button_evnet2(){
+            alert('很抱歉，你做出了错误的选择。')
+            const img=document.createElement("img");
+            img.src="微信图片_20261210201343_48_4.jpg";
+            img.width=200;
+
+             img.style.position = "fixed";
+             img.style.top = "20px";
+             img.style.right = "20px";
+             img.style.zIndex = "1000";
+            
+            document.body.appendChild(img);
+            
+        }
+    </script>
+        
+
+    </form>
+</body>
+</html>

@@ -34,7 +34,7 @@ function editRow(button){
         alert("输入错误");
     }else{
         name.innerHTML = inputName;
-        name.innerHTML = inputPhone;
+        phone.innerHTML = inputPhone;
     }
 
 }
