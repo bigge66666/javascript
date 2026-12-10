@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>表格的增删查改</title>
+    <style>
+        table{
+            width: 100%;/*令表格100%显示在网页中*/
+            border-collapse: collapse;
+            margin-top: 20px;
+            }
+        th,td{
+            border:lpx solid black;
+            text-align: center;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center;">表格的增删查改</h1>
+    <button onclick="addRow()">新增数据</button>
+    <table id="table">
+        <tr>
+            <th>姓名</th>
+            <th>联系方式</th>
+            <th>操作</th>
+        </tr>
+        <tr>
+            <td>老肥</td>
+            <td>18303190833</td>
+            <td>
+            <button onclick="editRow(this)">编辑</button>
+            <button onclick="deleterow(this)">删除</button>
+            </td>
+        </tr>
+    </table>
+    <script src="table.js"></script>
+</body>
+</html>
